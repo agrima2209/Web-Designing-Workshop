@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking</title>
+    <link rel="stylesheet" href="pa2.css">
+</head>
+<body>
+
+    <div class="booking-container">
+
+        <h2>Hotel Room Booking</h2>
+
+        <form>
+
+            <fieldset>
+                <legend>Guest Details</legend>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="Full Name">Full Name</label>
+                        <input type="text" name="Full Name" id="Full Name" placeholder="Enter full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="Email">Email Address</label>
+                        <input type="email" name="email" id="email" placeholder="Enter email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="Code">PIN Code</label>
+                        <input type="number" name="Code" id="Code" placeholder="Enter PIN code" maxlength="6" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="Guest">Number of Guests</label>
+                        <input type="number" name="Guest" id="Guest" min="1" max="10" placeholder="Enter guests" required>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Stay Details</legend>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="date">Check-in Date</label>
+                        <input type="date" name="date" id="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Check-out Date</label>
+                        <input type="date" name="date" id="date" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Room Type</label>
+
+                        <select required>
+                            <option value="">-- Select a room --</option>
+                            <option>Single Room</option>
+                            <option>Double Room</option>
+                            <option>Deluxe Room</option>
+                            <option>Suite Room</option>
+                        </select>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <div class="buttons">
+                <button type="submit">Book Now</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+
+        </form>
+
+    </div>
+    <br><br><br><br>
+        <hr>
+  <footer align="center">   
+   <p>Name:Agrima Chaurasia
+    <br>Branch:B.Tech CSE
+    <br>Sec:2
+    <br>Adms. no.:2026B01010508
+   </p>
+  </footer>    
+
+</body>
+</html>
