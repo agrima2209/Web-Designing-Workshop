@@ -1,0 +1,69 @@
+body {
+    font-family: 'Times New Roman'; Serif
+}
+
+.container {
+    width: 520px;
+    margin: 10px auto;
+}
+
+header {
+    background-color: #20277f;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+h3 {
+    margin-left: 68px;
+}
+
+table {
+    width: 75%;
+    margin: auto;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+caption {
+    margin-bottom: 5px;
+}
+
+th, td {
+    border: 1px solid#999;
+    padding: 4px;
+}
+
+th {
+    background-color: #e8e9f5;
+    text-align: center;
+}
+
+form {
+    width: 72%;
+    margin: 15px auto 10px;
+}
+
+fieldset {
+    padding: 8px;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 170px;
+}
+
+textarea {
+    width: 310px;
+    height: 42px
+}
+
+footer {
+    background-color: #20277f;
+    color: white;
+    text-align: center;
+    padding: 6px;
+    font-size: 13px;
+}
